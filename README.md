@@ -3,6 +3,7 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.8%2B-5C3EE8?logo=opencv&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-00C853?logo=github)](https://tanayprobo.github.io/cv-motion-timelapse-maker/)
 
 > **Smart keyframe gate that only captures frames when scene change exceeds your threshold.**
 
@@ -13,6 +14,13 @@ Category: **Computational Photography & Geometry**
 - Avoids wasting storage on static frames in long timelapse sessions
 - Measures normalized L1 scene difference between keyframes
 - Displays capture count and live difference meter
+
+
+## Live Web Deployment
+
+Run directly in your browser (webcam, image upload, or built-in animated demo — zero install):
+
+👉 **https://tanayprobo.github.io/cv-motion-timelapse-maker/**
 
 ## Installation
 
